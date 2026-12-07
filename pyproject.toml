@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exa-py"
+description = "A Python 'exa' clone for Windows / cross-platform use."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "networkluki", email = "ghosthackerboy@gmail.com" }]
+keywords = ["exa", "cli", "linux", "windows"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+version = "1.0.0"
+
+[project.urls]
+Homepage = "https://github.com/networkluki/exa"
+Changelog = "https://github.com/networkluki/exa/blob/main/CHANGELOG.md"
+
+[project.scripts]
+exa = "exa:main"
+
+[tool.setuptools]
+py-modules = ["exa"]
+
